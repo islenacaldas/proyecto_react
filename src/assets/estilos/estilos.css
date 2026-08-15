@@ -12,6 +12,7 @@
   height: 100%;
   width: auto;
 }
+
 .texto-servicio {
   text-align: center;
   padding: 40px;
@@ -19,4 +20,13 @@
   line-height: 1.3rem;
   font-size: 0.8rem;
   color: black;
+}
+.producto {
+  font-size: 1.2rem;
+  font-weight: bold;
+  font-style: italic;
+  padding-bottom: 30px;
+}
+.descripcion-producto {
+  text-align: justify;
 }
