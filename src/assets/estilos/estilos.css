@@ -8,3 +8,15 @@
   background-color: white;
   box-shadow: #343434 5px 5px 10px;
 }
+.imagen-servicio {
+  height: 100%;
+  width: auto;
+}
+.texto-servicio {
+  text-align: center;
+  padding: 40px;
+  font-family: sans-serif;
+  line-height: 1.3rem;
+  font-size: 0.8rem;
+  color: black;
+}
